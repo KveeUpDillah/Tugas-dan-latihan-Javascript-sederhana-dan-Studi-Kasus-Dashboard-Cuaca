@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif
+}
+
+body {
+  background-color: #ffe5e5; 
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: #ffffff;
+  padding: 22px 28px;
+  border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(27, 40, 60, 0.08);
+  width: 380px;            
+  text-align: center;
+}
+
+#header-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #000000;
+  margin-bottom: 14px;
+}
+
+.input-row {
+  display: flex;
+  justify-content: center; 
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.input-row input {
+  width: 220px;            
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: box-shadow .18s, border-color .18s;
+}
+
+.input-row input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.08);
+}
+
+.input-row button {
+  padding: 8px 14px;
+  background: #11c63b;     
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform .08s, background .12s;
+}
+
+.input-row button:hover {
+  background: #00811c;
+  transform: translateY(-1px);
+}
+
+
